@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 50px auto;
+    width: 80%;
+    color: #000000;
+}
+
+.judul {
+    background-color: #2600ff;
+    display: table;
+    padding: 3px;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.subjudul {
+    background-color: #00ff2f;
+    display: table;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.judul2 {
+    background-color: #00ff0d;
+    display: table;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.judul3 {
+    background-color: #ff0000;
+    display: table;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
