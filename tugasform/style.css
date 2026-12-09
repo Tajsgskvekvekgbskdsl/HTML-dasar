@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 50px auto;
+    width: 80%;
+    color: #000000;
+}
+
+.tabel {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.navbar {
+    background-color: #6354b7;
+    border: 1px solid #000000;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10px;
+}
+
+header {
+    background-color: #2600ff;
+    display: center;
+    padding: 5px;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
